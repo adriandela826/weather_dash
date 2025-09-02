@@ -1,0 +1,111 @@
+*{
+    font-family:'Times New Roman', Times, serif;
+}
+
+body{
+    background-color: black;
+}
+
+.card{
+    width: 90%;
+    max-width: 300px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    margin: 20px auto 0;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search input{
+    width: 60%;
+    border-radius: 50px;
+    outline: none;
+    border: none;
+    padding: 15px 30px;
+}
+
+.search #button{
+    border-radius: 50%;
+    padding: 12px 14px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search #button img{
+    width: 15px;
+}
+
+.weather{
+    display: none;
+}
+
+.weather img{
+width: 130px;
+padding-top: 30px;
+}
+
+.weather h1 {
+    color: white;
+    font-size: 50px;
+    margin: 0 0 10px;
+    font-weight: 600
+}
+
+.weather h2 {
+    color: white;
+    font-size: 35px;
+    margin: 0;
+    font-weight: 500;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+} 
+
+.details img{
+    width: 30px;
+    height: 30px;
+    padding: 25px 10px 0;
+}
+
+.details [class*="col"]{
+    display: flex;
+}
+
+[class*="col"] [class*="group"] p{
+    color: white;
+}
+
+[class*="col"] [class*="group"] p:first-child{
+    margin-bottom:5px;
+    text-align: left;
+    font-size: 25px;
+}
+
+[class*="col"] [class*="group"] p:last-child{
+    margin-top:0
+}
+
+.error{
+text-align: start;
+color: white;
+display: none;
+
+}
+
+.error p{
+margin-bottom: 0;
+font-weight: 600;
+}
+
+
+
